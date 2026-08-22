@@ -1,0 +1,47 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node --env-file .env --watch src/server.js",
+    "build": "webpack --mode production",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.2",
+    "@hono/oauth-providers": "0.8.0",
+    "assert": "^2.1.0",
+    "browserify-zlib": "^0.2.0",
+    "buffer": "^6.0.3",
+    "bufferutil": "^4.1.0",
+    "crypto-browserify": "^3.12.1",
+    "hono": "^4.7.10",
+    "https-browserify": "^1.0.0",
+    "iron-session": "8.0.1",
+    "jquery": "3.6.0",
+    "net": "^1.0.2",
+    "os-browserify": "^0.3.0",
+    "path-browserify": "^1.0.1",
+    "querystring-es3": "^0.2.1",
+    "socket.io": "4.5.1",
+    "socket.io-client": "4.5.1",
+    "stream-browserify": "^3.0.0",
+    "stream-http": "^3.2.0",
+    "timers-browserify": "^2.0.12",
+    "tls": "^0.0.1",
+    "url": "^0.11.4",
+    "utf-8-validate": "^6.0.6",
+    "util": "^0.12.5"
+  },
+  "devDependencies": {
+    "@babel/core": "7.17.5",
+    "@babel/preset-env": "7.16.11",
+    "babel-loader": "8.2.3",
+    "webpack": "5.69.1",
+    "webpack-cli": "4.9.2"
+  }
+}
